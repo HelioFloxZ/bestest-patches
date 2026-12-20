@@ -15,7 +15,7 @@ group = "com.heliofloxz.bestestpatches"
 patches {
     about {
         name = "Bestest Patches"
-        description = "Custom patches for Android apps, built for Morphe Manager."
+        description = "Bestest Patches brings custom Android app patches to Morphe Manager."
         source = "https://github.com/HelioFloxZ/bestest-patches"
         author = "HelioFloxZ"
         contact = "https://github.com/HelioFloxZ"
