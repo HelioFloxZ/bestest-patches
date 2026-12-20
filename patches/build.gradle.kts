@@ -10,7 +10,7 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group= "com.heli o.floxz.bestestpatches"
+group = "com.heliofloxz.bestestpatches"
 
 patches {
     about {
