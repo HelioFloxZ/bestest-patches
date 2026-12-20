@@ -1,3 +1,9 @@
+## [1.0.0-dev.3](https://github.com/HelioFloxZ/bestest-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* correct Bestest Patches project group ([2ebee8c](https://github.com/HelioFloxZ/bestest-patches/commit/2ebee8c937b864a5bd5e3751adf63ff4b3935b5d))
+
 ## [1.0.0-dev.2](https://github.com/HelioFloxZ/bestest-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-20)
 
 ### ✨ New Features
