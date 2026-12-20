@@ -67,4 +67,4 @@ For more information, see the [Morphe documentation](https://github.com/MorpheAp
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE).
+Bestest Patches is licensed under the [GNU General Public License v3.0](LICENSE).
