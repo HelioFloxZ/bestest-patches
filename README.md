@@ -28,12 +28,7 @@ You can also add the source manually:
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.1](https://github.com/HelioFloxZ/bestest-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
-
-| # | App | Patches | Version | Package |
-|---|---|---|---|---|
-| 1 | [**Google Phone**](PATCHES.md#google-phone-comgoogleandroiddialer) | 1 | `experimental 251.0.1043207106-publicbeta-downloadable` | [`com.google.android.dialer`](https://play.google.com/store/apps/details?id=com.google.android.dialer) |
-| 2 | [**XYZ app**](PATCHES.md#xyz-app-comexampleapp) | 1 | `2.0.0`, `1.0.2` | [`com.example.app`](https://play.google.com/store/apps/details?id=com.example.app) |
+> Patch compatibility and release details are generated automatically during each release.
 <!-- PATCHES_END -->
 
 See [PATCHES.md](PATCHES.md) for the generated compatibility list and patch descriptions.
