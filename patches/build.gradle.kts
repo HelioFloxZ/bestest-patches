@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group= "com.heli o.floxz.bestestpatches"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Bestest Patches"
+        description = "Custom patches for Android apps, built for Morphe Manager."
+        source = "https://github.com/HelioFloxZ/bestest-patches"
+        author = "HelioFloxZ"
+        contact = "https://github.com/HelioFloxZ"
+        website = "https://github.com/HelioFloxZ/bestest-patches"
         license = "GPLv3"
     }
 }
