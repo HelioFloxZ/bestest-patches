@@ -1,3 +1,13 @@
+## 1.0.0 (2026-12-20)
+
+### ✨ New Features
+
+* publish Bestest Patches source metadata ([430e39a](https://github.com/HelioFloxZ/bestest-patches/commit/430e39a8765bac746a9855be7baa82a3fbf5b419))
+
+### 🐛 Bug Fixes
+
+* point main source metadata to latest Bestest Patches bundle ([cf44902](https://github.com/HelioFloxZ/bestest-patches/commit/cf449029a5fc38db3da3179990d20d906df5de59))
+
 ## [1.0.0-dev.2](https://github.com/HelioFloxZ/bestest-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-20)
 
 ### ✨ New Features
