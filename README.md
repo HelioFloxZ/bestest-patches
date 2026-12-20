@@ -1,31 +1,29 @@
-# 👋🧩 HelioFloxZ · Morphe Patches
+# 🧩 Bestest Patches
 
-A community-facing collection of Morphe patches maintained by **HelioFloxZ**. This repository contains patches for supported Android apps, with compatibility details and source code available for anyone to inspect.
+**Bestest Patches** is a collection of custom patches for Android apps, built for **Morphe Manager**. This repository shares patch releases, supported app versions, and the source code used to create them.
 
 ## ❓ About
 
-This is my personal Morphe patch source. Each patch is developed for a specific app and version, so compatibility can vary between releases and devices.
+The goal of Bestest Patches is simple: make useful app modifications available through one Morphe source. Patches are version-specific, so always check compatibility before applying one.
 
-### How to use these patches
+## 🚀 Add Bestest Patches to Morphe
 
-**Recommended:** Add this repository directly in Morphe Manager using the button below.
+Tap the button below to add this repository as a source in Morphe Manager.
 
 <a href="https://morphe.software/add-source?github=HelioFloxZ/bestest-patches">
-  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add Bestest Patches to Morphe" height="48">
 </a>
 
-Or open Morphe Manager and manually add this source:
+You can also add the source manually:
 
 `https://github.com/HelioFloxZ/bestest-patches`
 
-After adding the source:
+### Using the source
 
-1. Open the repository's patch list in Morphe Manager.
-2. Check the supported app and version shown for the patch.
-3. Select the patch you want and follow Morphe Manager's prompts.
-4. Install and test the patched app.
-
-**Important:** Always keep a copy of the original app and your important data. A patch marked experimental may not work on other app versions or devices. Do not assume a patch is compatible just because the app has the same name.
+1. Add **Bestest Patches** in Morphe Manager.
+2. Open the available patch list.
+3. Select a patch that matches your installed app version.
+4. Apply it and follow Morphe Manager's instructions.
 
 ## 🩹 Patches list
 
@@ -38,35 +36,35 @@ After adding the source:
 | 2 | [**XYZ app**](PATCHES.md#xyz-app-comexampleapp) | 1 | `2.0.0`, `1.0.2` | [`com.example.app`](https://play.google.com/store/apps/details?id=com.example.app) |
 <!-- PATCHES_END -->
 
-See [PATCHES.md](PATCHES.md) for the generated patch details and supported versions.
+See [PATCHES.md](PATCHES.md) for the generated compatibility list and patch descriptions.
 
-## 🧪 Compatibility and safety
+## 📱 Compatibility
 
-- Check the exact app version before applying a patch.
-- Experimental patches are version-specific and may stop working after an app update.
-- Google Phone call-recording availability can still depend on Google's country, device, and feature eligibility checks.
-- Follow local laws and make sure everyone on a call is appropriately informed before recording.
-- If a patch causes problems, remove the patched app and reinstall the original version.
+- Each patch targets specific app versions.
+- Experimental patches may fail or stop working after an app update.
+- Check the package name and version before patching.
+- Keep a copy of the original app so you can restore it if needed.
+- Google Phone call-recording support may still depend on Google's own country, device, and feature eligibility checks. Follow local recording laws and ensure everyone involved is appropriately informed.
 
-## 🐛 Issues and contributions
+## 🐛 Report an issue
 
-Found a bug or compatibility issue? Open a GitHub issue and include:
+If a patch fails, open an issue and include:
 
-- The patch name.
-- The target app version and package name.
-- Your Android version and device model.
-- The error message or a clear description of what happened.
+- Patch name.
+- App package name and version.
+- Android version and device model.
+- The error message or steps needed to reproduce the problem.
 
-Please do not include private call recordings, phone numbers, account details, or other personal information in issue reports.
+Do not attach private call recordings, phone numbers, account credentials, or other sensitive personal data.
 
-## 🛠️ Building locally
+## 🛠️ Build from source
 
 1. Clone this repository.
 2. Run `./gradlew buildAndroid`.
-3. Find the generated `.mpp` file in `patches/build/libs/patches-*.mpp`.
-4. Add the built patch bundle to Morphe Manager and test it with the matching app version.
+3. Find the generated `.mpp` bundle in `patches/build/libs/patches-*.mpp`.
+4. Add the bundle to Morphe Manager and test it with the matching app version.
 
-See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation) for build and patching guidance.
+For more information, see the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation).
 
 ## 📜 License
 
